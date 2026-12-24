@@ -10,6 +10,17 @@ This repository contains information and resources related to the paper "Mind th
 
 Integrating Large Language Models (LLMs) into complex software systems enables the generation of human-understandable explanations of opaque AI processes, such as automated task planning. However, the quality and reliability of these explanations heavily depend on effective prompt engineering. The lack of a systematic understanding of how diverse stakeholder groups formulate and refine prompts hinders the development of tools that can automate this process. We address this gap through COMPASS (COgnitive Modelling for Prompt Automated Synthesis), a self-adaptive approach that formalises prompt engineering as a cognitive and probabilistic decision-making process. COMPASS models unobservable users' latent cognitive states, such as attention and comprehension, uncertainty, and observable interaction cues as a POMDP, whose synthesised policy enables adaptive generation of explanations and prompt refinements. We evaluate COMPASS using two diverse cyber-physical system case studies to assess the adaptive explanation generation and their qualities, both quantitatively and qualitatively.
 
+### To cite this work:
+```
+@inproceedings{vazquez2026mind,
+  title={Mind the Prompt: Self-adaptive Generation of Task Plan Explanations via LLMs},
+  author={V{\'a}zquez, Gricel and Evangelidis, Alexandros and Shahbeigi, Sepeedeh and Calinescu, Radu and Gerasimou, Simos},
+  booktitle={Proceedings of the 21st International Conference on Software Engineering for Adaptive and Self-Managing Systems},
+  pages={162--175},
+  year={2026}
+}
+```
+
 ## Core Problem
 
 Large Language Models (LLMs) can explain complex AI processes, but the quality of these explanations depends heavily on "prompt engineering"—how the request for an explanation is phrased. Different users (e.g., developers, end-users, managers) have different needs and levels of understanding, making it difficult to manually create the "perfect" prompt. This paper addresses the lack of a systematic way to automate and adapt this prompt engineering process.
